@@ -1,18 +1,13 @@
 # Compatibility matrix
 
-Only mark a build **Supported** after successful in-game testing on a clean install.
+**No public game integration is currently supported.**
 
-| Defilade build | macOS | Architecture | Install check | In-game test | Status |
+| Game build | macOS | Architecture | Local preflight | Real in-game behavior | Status |
 |---|---|---|---|---|---|
-| 0.1.250 | 26.5.1 | Apple Silicon | Historical local check reported PASS | Not independently documented here | Experimental / unverified |
+| 0.1.247 | — | — | Original upstream target reported; not verified by this project | Not tested | Unsupported |
+| 0.1.250 (18 Dec 18:47 build) | 26.5.1 | Apple Silicon | Beta 3 script and supply signatures: PASS; Beta 4 additionally found population-cap interface | Beta 3 panel opened, resource buttons ineffective; Beta 4 resource/cap changes not verified | Experimental; not supported for public release |
+| Any other build | — | — | Not reviewed | Not tested | Unsupported |
 
-## Test checklist
-- [ ] Game starts from launcher.
-- [ ] Trainer module is actually loaded (not just a menu/loader log).
-- [ ] Panel opens and closes.
-- [ ] Supply visibly changes in-match.
-- [ ] Manpower visibly changes in-match.
-- [ ] Population cap scope is documented (player only vs all teams).
-- [ ] Multiplayer modes disable trainer actions.
-- [ ] Steam original and saves remain unchanged.
-- [ ] Uninstall restores previous state.
+These are historical maintainer reports from 2026-12-19, not independently reproduced on a Mac in this repository. A game update may change its internal interfaces, build stamp, or resource formats even when the version string is unchanged. The read-only doctor identifies observed metadata only; it cannot authorize loading the trainer.
+
+See [TESTING.md](TESTING.md) for the acceptance checklist and diagnostics. A supported entry requires evidence of actual resource readback, population-cap scope and restoration, offline-only actions, safe rollback, and a preserved Steam installation.

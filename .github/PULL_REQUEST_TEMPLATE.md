@@ -12,7 +12,8 @@
 
 ## Testing
 
-- [ ] Built successfully on macOS.
+- [ ] Relevant synthetic/unit tests passed (describe results below).
+- [ ] Real Mac tests performed, if this changes game integration; otherwise state not applicable.
 - [ ] Tested the affected functionality.
 - [ ] Checked for regressions in related features.
 
@@ -21,3 +22,7 @@
 - [ ] My changes follow the project's contribution guidelines.
 - [ ] I have updated documentation when necessary.
 - [ ] I have not included secrets, personal data, or unrelated files.
+
+- [ ] Origins and permissions documented for added or adapted files.
+- [ ] AI assistance disclosed if material.
+- [ ] No unverified claims of game compatibility.

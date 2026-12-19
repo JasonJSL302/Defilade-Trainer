@@ -19,3 +19,9 @@ Before publishing source or binaries, identify the origin and license of every c
 Do not publish a binary containing `Defilade.app`, `Defilade.pck`, Steam libraries, proprietary assets, or a third-party loader unless the rights holder explicitly permits redistribution.
 
 The MIT License is a permissive open-source license, but it does not remove obligations attached to third-party materials. This document is project guidance, not legal advice.
+
+## Historical experimental version
+
+The supplied EA.3.8 archive's community license permits specified free noncommercial uses and redistribution, with notices and attribution, and reserves commercial use unless written permission is obtained. Those conditions are not equivalent to MIT. See the [Open Source Definition](https://opensource.org/osd), section 6. The project's independently authored public tooling and synthetic policy are intended to be MIT; the earlier EA.3.8-dependent trainer and loader are excluded.
+
+Before integrating a game adapter, record file-level origins, documented permissions, and any required notices. Obtain permission applicable to MIT distribution for any adapted upstream code, or develop an independent authorized replacement. Confirm the actual game's modding permissions and use an authorized integration mechanism. Do not treat an absence of documentation as permission.

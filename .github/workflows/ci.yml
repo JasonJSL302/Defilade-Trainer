@@ -1,0 +1,40 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Source checks (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify tracked files
+        run: python3 -m tools.repository_guard
+      - name: Run synthetic tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Get verified Godot for synthetic policy tests
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o godot.zip https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c -
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+      - name: Run standalone Godot policy tests
+        if: runner.os == 'Linux'
+        run: '"$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64" --headless --path prototype --script res://test_policy.gd'
