@@ -8,7 +8,7 @@ Checked boxes refer to completed work, not promises. The public source-only deve
 - [x] State unofficial, offline-only scope and expected compatibility limitations.
 - [x] Provide read-only diagnostics, artifact guard, tests and CI configuration.
 - [x] Provide compatibility/test guidance and release instructions.
-- [ ] Verify remote CI runs successfully on both runners.
+- [x] Verify remote CI runs successfully on both runners ([first successful run](https://github.com/JasonJSL302/Defilade-Trainer/actions/runs/50479386368)).
 - [ ] Enable appropriate main-branch protections (at minimum prevent deletion and force-push; avoid locking out sole maintainer).
 - [ ] Enable and verify private vulnerability reporting.
 
