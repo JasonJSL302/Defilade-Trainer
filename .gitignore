@@ -38,3 +38,28 @@ out/
 # Game data and private files
 save-backup/
 SoloTrainer-report*/
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Do not redistribute game data, native loaders, or private diagnostics.
+*.pck
+*.gdc
+*.dylib
+*.so
+*.dll
+*.exe
+*.framework/
+*.icns
+*.glb
+*.gltf
+*.pkg
+*.sav
+*.pem
+*.p12
+*.key
+SoloTrainer-beta4-backup*/
+steam-source.txt

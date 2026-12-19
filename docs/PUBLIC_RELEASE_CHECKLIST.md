@@ -1,33 +1,28 @@
 # Public release checklist
 
-## Ownership and licensing
-- [ ] Confirm authorship of every source file.
-- [ ] Audit code copied/adapted from EA.3.8 and community mods.
-- [ ] Record upstream URL, version/commit, author, license, and modifications.
-- [ ] Obtain permission for components without clear redistribution rights, or exclude them.
-- [ ] Confirm no game files, Steam libraries, proprietary assets, or private data are included.
-- [ ] Add final `LICENSE` after the audit.
-- [ ] Add `THIRD_PARTY_NOTICES.md`.
+Checked boxes refer to completed work, not promises. The public source-only development project and a functioning game integration are separate milestones.
 
-## Technical quality
-- [ ] Clean install test on supported macOS.
-- [ ] Apple Silicon tests on explicitly supported game builds.
-- [ ] Verify actual in-match supply/manpower/population changes.
-- [ ] Verify multiplayer modes disable trainer actions.
-- [ ] Verify backup, rollback, update, and uninstall.
-- [ ] Unknown game builds fail safely.
-- [ ] Sign/notarize macOS app where feasible; publish checksums.
-- [ ] Remove personal paths, usernames, save backups, and local logs from release artifacts.
+## Community foundation
+- [x] Create the public repository and original-code MIT license.
+- [x] Add README, contribution guidelines, conduct/security policy, issue/PR templates.
+- [x] State unofficial, offline-only scope and expected compatibility limitations.
+- [x] Provide read-only diagnostics, artifact guard, tests and CI configuration.
+- [x] Provide compatibility/test guidance and release instructions.
+- [ ] Verify remote CI runs successfully on both runners.
+- [ ] Enable appropriate main-branch protections (at minimum prevent deletion and force-push; avoid locking out sole maintainer).
+- [ ] Enable and verify private vulnerability reporting.
 
-## GitHub
-- [ ] Create public repository `Defilade-Trainer`.
-- [ ] Add README, CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, issue/PR templates.
-- [ ] Enable branch protection and pull-request review.
-- [ ] Enable private vulnerability reporting.
-- [ ] Add release notes, checksums, and compatibility matrix.
-
-## Community
-- [ ] State that the project is unofficial and single-player only.
-- [ ] Publish install/update/rollback/uninstall instructions.
-- [ ] Provide log-redaction guidance.
-- [ ] Recruit testers before v1.0.
+## Installable release gates
+- [ ] Confirm file-level provenance and permission for the game integration.
+- [ ] Obtain MIT-compatible permission for adapted EA.3.8 code or implement an independent authorized adapter.
+- [ ] Verify any required third-party loader's source, exact build, licenses, and redistribution rights; otherwise exclude it.
+- [ ] Confirm the selected game extension mechanism is permitted by the game/platform rules.
+- [ ] Implement/install only on an explicitly verified build; unknown builds fail safely.
+- [ ] Verify clean installation and launcher on real Apple Silicon macOS.
+- [ ] Verify real in-match supply and manpower changes; no false success.
+- [ ] Verify real population cap changes, scope, and restoration.
+- [ ] Confirm multiplayer actions, spectator mode and inactive matches are disabled.
+- [ ] Verify save backup, rollback, update, uninstall and untouched Steam original.
+- [ ] Confirm no game files, Steam runtime, proprietary assets, raw private logs, or saves in release.
+- [ ] Document final dependency notices, signing status, checksums, and user instructions.
+- [ ] Review final package; publish a prerelease only after all relevant blocking checks pass.

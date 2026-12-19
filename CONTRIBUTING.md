@@ -17,6 +17,9 @@ Thanks for your interest in helping improve Defilade Trainer!
 ## AI-assisted contributions
 AI tools may be used as development aids, but contributors remain responsible for the code they submit. If AI materially helped generate or modify a contribution, briefly disclose that assistance in the pull request description. Review generated code, verify its license and provenance, and run appropriate tests; do not submit unreviewed AI output or claim tests that were not performed.
 
+## Local checks
+Run `python3 -m tools.repository_guard` after staging files, then `python3 -m unittest discover -s tests -v`. For Godot policy changes, run `godot --headless --path prototype --script res://test_policy.gd`. See [TESTING.md](docs/TESTING.md). Mock tests are not game runtime verification.
+
 ## Pull requests
 - Open a pull request against the `main` branch.
 - Use the pull request template to summarize the change, related issue, and testing.
