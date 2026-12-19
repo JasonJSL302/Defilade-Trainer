@@ -14,6 +14,9 @@ Thanks for your interest in helping improve Defilade Trainer!
 - Keep all trainer behavior limited to offline/single-player use.
 - Never overwrite the Steam original; document any compatibility or data-impacting behavior.
 
+## AI-assisted contributions
+AI tools may be used as development aids, but contributors remain responsible for the code they submit. If AI materially helped generate or modify a contribution, briefly disclose that assistance in the pull request description. Review generated code, verify its license and provenance, and run appropriate tests; do not submit unreviewed AI output or claim tests that were not performed.
+
 ## Pull requests
 - Open a pull request against the `main` branch.
 - Use the pull request template to summarize the change, related issue, and testing.
