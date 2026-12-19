@@ -1,0 +1,50 @@
+# Defilade Trainer
+
+**Independent, community-maintained single-player helper for Defilade on macOS.**
+
+> **Status: Planning / experimental.** This repository scaffold is documentation only. It is not an official Defilade product and does not claim compatibility with any game build until documented in-game tests pass.
+
+Defilade Trainer aims to make optional single-player quality-of-life tools easier to install and maintain on macOS, initially focusing on Apple Silicon.
+
+## Goals
+- Reversible installer and uninstaller.
+- Detect game build and fail safely on unknown versions.
+- Keep the Steam installation untouched; use a separate community copy where permitted.
+- Optional single-player supply, manpower, and population-cap controls, subject to verified APIs.
+- Clear diagnostics and community contributions.
+
+## Non-goals
+- Multiplayer cheating, matchmaking manipulation, anti-cheat bypass, or online advantage.
+- Redistribution of Defilade game files, Steam runtime files, proprietary assets, or third-party mods without explicit permission.
+
+## Current status
+| Area | Status |
+|---|---|
+| Repository documentation scaffold | Prepared |
+| Source provenance and license audit | Required before public code release |
+| Installer / launcher | Experimental; requires independent review |
+| Version detection | Planned |
+| F8 trainer | Not independently verified for public release |
+| In-game compatibility matrix | Not established |
+
+## Safety
+1. Close Defilade and Steam before install/update.
+2. Back up saves before operations that change game data.
+3. Never overwrite the Steam original.
+4. Keep sanitized logs for bug reports.
+5. Do not upload game archives, proprietary files, or private save data.
+
+## Requirements (planned)
+- macOS; Apple Silicon first. Intel support is not promised.
+- Legitimate Steam installation of Defilade.
+- A game build listed as supported in release notes.
+- Dependencies only where their licenses and redistribution permissions allow.
+
+## Development
+See `docs/ARCHITECTURE.md`, `docs/COMPATIBILITY.md`, `docs/LICENSING.md`, and `docs/PUBLIC_RELEASE_CHECKLIST.md`.
+
+## Reporting issues
+Include macOS version, Mac architecture, game build, Trainer version, reproduction steps, and sanitized logs. Remove usernames, local paths, tokens, and personal data.
+
+## Disclaimer
+Defilade Trainer is independent and is not affiliated with, endorsed by, or sponsored by RBGames, Valve, or third-party mod authors. Defilade and related marks belong to their respective owners. Intended for offline/single-player use only. Respect game terms, platform rules, and third-party licenses.
