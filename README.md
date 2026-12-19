@@ -46,6 +46,9 @@ See `docs/ARCHITECTURE.md`, `docs/COMPATIBILITY.md`, `docs/LICENSING.md`, and `d
 ## License
 Defilade Trainer's original source code and documentation are released under the [MIT License](LICENSE). Third-party components and proprietary game materials are not covered by this license; see [docs/LICENSING.md](docs/LICENSING.md).
 
+## AI-assisted development
+AI tools have been used to assist the project maintainer with planning, drafting documentation, and development tasks. AI-generated suggestions or code are not treated as automatically correct: the maintainer is responsible for reviewing contributions, checking licensing and provenance, and validating behavior through testing. AI tools are not project authors, maintainers, or contributors.
+
 ## Reporting issues and suggesting features
 - [Report a bug](https://github.com/JasonJSL302/Defilade-Trainer/issues/new?template=bug_report.yml)
 - [Suggest a feature](https://github.com/JasonJSL302/Defilade-Trainer/issues/new?template=feature_request.yml)
