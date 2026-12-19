@@ -43,6 +43,9 @@ Defilade Trainer aims to make optional single-player quality-of-life tools easie
 ## Development
 See `docs/ARCHITECTURE.md`, `docs/COMPATIBILITY.md`, `docs/LICENSING.md`, and `docs/PUBLIC_RELEASE_CHECKLIST.md`.
 
+## License
+Defilade Trainer's original source code and documentation are released under the [MIT License](LICENSE). Third-party components and proprietary game materials are not covered by this license; see [docs/LICENSING.md](docs/LICENSING.md).
+
 ## Reporting issues and suggesting features
 - [Report a bug](https://github.com/JasonJSL302/Defilade-Trainer/issues/new?template=bug_report.yml)
 - [Suggest a feature](https://github.com/JasonJSL302/Defilade-Trainer/issues/new?template=feature_request.yml)
