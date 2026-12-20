@@ -14,11 +14,11 @@ Checked boxes refer to completed work, not promises. The public source-only deve
 
 ## Installable release gates
 - [ ] Confirm file-level provenance and permission for the game integration.
-- [ ] Obtain MIT-compatible permission for adapted EA.3.8 code or implement an independent authorized adapter.
+- [ ] For an all-MIT adapter, obtain MIT-compatible upstream permission or implement an independent authorized replacement. For the separate planned noncommercial package, review file-level scope and retain applicable upstream license, attribution and modification notices.
 - [ ] Verify any required third-party loader's source, exact build, licenses, and redistribution rights; otherwise exclude it.
 - [ ] Confirm the selected game extension mechanism is permitted by the game/platform rules.
 - [ ] Implement/install only on an explicitly verified build; unknown builds fail safely.
-- [ ] Verify clean installation and launcher on real Apple Silicon macOS.
+- [ ] Verify clean installation and launcher on real Apple Silicon macOS (RC1 candidate prepared; no real Mac result yet).
 - [ ] Verify real in-match supply and manpower changes; no false success.
 - [ ] Verify real population cap changes, scope, and restoration.
 - [ ] Confirm multiplayer actions, spectator mode and inactive matches are disabled.
