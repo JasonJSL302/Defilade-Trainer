@@ -1,0 +1,60 @@
+Defilade 社区整合 MOD  ·  macOS 原生测试版
+原整合作者  香草的萌物主（VannilaCat）
+
+本修改版沿用整合包 3.06 的脚本和素材，并合入后续开发修正。主要改动包括匹配正式版资源、使用官方语言接口载入社区译文及补充的 EA 界面文案、接入原生 Steam 私密房和 Steam 传输、调整局域网席位同步，以及独立的载具研究选项、更新正式版安装管理。原游戏和商标归各自权利人所有，游戏开发者未为本包背书。
+原项目的适用条款见 LICENSE.txt。第三方素材各自遵循原许可。整合包许可不授予第三方内容的独立分发权。使用或再分发前，请分别核对各项授权。
+
+载具第一人称改进由 SWATTom 制作，沿用用户提供的 vehicle_first_person_v15_6(高清热成像) 版本和整合适配。
+执政官组件源自用户提供的 defilade_lan_v298_archon，使用社区整合版的席位及联机逻辑。
+中国阵营与替代素材沿用原整合包中用户提供并处理过的八个模型，处理包括减面、材质和动画适配。既有文件无完整授权记录，未另行推定许可。
+D-30 模型沿用原文件，卡片与剪影由模型渲染。T-64 调整了材质、缩放、轴点和游戏展示。固定防空阵地的详细改动与署名见 data/mods/defilade_lan/field_mount_license.txt。
+本版将模型署名中的网页地址改为作者、平台和作品编号，保留模型内容和授权信息。CC BY 4.0 许可正文见 CC-BY-4.0.txt。
+含 Sketchfab Standard 条款的素材请逐项确认授权。游戏内的模型、贴图、声音及其他第三方内容不随本项目代码许可自动转授权。
+
+简体中文字体使用 Adobe 思源黑体 2.005R 简体中文可变字体。包内版本移除字体元数据中的网址，按 SIL Open Font License 1.1 更名为 Community Han CN VF（社区黑体）。字形与字重数据保持原样。版权和字体许可全文位于 data/mods/community_zh/OFL.txt。字体不受本整合包的非商业许可限制。
+
+以下为随附模型内嵌的作者、来源与许可信息。
+
+field_mount.glb
+LuckySkink9661, CC BY 4.0 — Sketchfab fdae5a37901941fea3a02578506072a3 — simplified and retextured for this mod
+
+bmpt.glb   BMPT Terminator – Russian Army (WARNO mod)
+rran81
+SKETCHFAB Standard
+Sketchfab ace8ceb0985b41e89d7e15a4de6ecec2
+
+d30.glb   D-30 howitzer
+42manako
+CC-BY-4.0
+Sketchfab 0f37641766054d9c9ff0666158b26426
+
+himars.glb   M142 HIMARS – US Army (WARNO mod)
+rran81
+SKETCHFAB Standard
+Sketchfab 77813273fa3f4064988284465d452f37
+
+pantsir.glb   Pantsir-S1 SPAAGM – Russian Army (WARNO mod)
+rran81
+SKETCHFAB Standard
+Sketchfab 186abc9a365b49f7b5639ae1b7c4416e
+
+t64.glb
+T-64 MBT [MAIN BATTLE TANK] by Muhamad Mirza Arrafi, Sketchfab 58321766e5b64399aa2679ca6f6da297, CC BY 4.0. Adapted scale, pivots and game renders.
+
+社区版使用修改过的 Sentry Godot 2.4.0 离线扩展和 godot-cpp。修改包括固定组件列表、版本检查和独立目录加载。开源组件另见原生组件许可.txt。
+
+Defilade Solo Trainer beta5 非商业修改版。本次修改为人力等待状态、Mac 备用快捷键、独立人口上限读回提示和即时训练。
+即时训练适配参考 VannilaCat 的 ai_grace/reinforcements.gd 中 advance_production 的生产设施计时机制；
+仅限本地单人，未引入其他 Mod 代码、原生加载器、游戏文件或第三方模型。
+
+Beta 6 非商业诊断修改：窗口级快捷键监听与去重、只读 HUD 候选诊断、人口设置失败时尝试恢复、诊断摘要导出。未修改官方 HUD 或原游戏资源。
+
+Beta 7 非商业修改：移除未能在实机收到的 F8 和 Ctrl+M 快捷键；仅保留 Cmd+Shift+M 及鼠标按钮。保留原接口读回、恢复和诊断，不修改游戏原版 HUD。
+
+Beta 7 RC1：独立首次安装候选包。只从用户选取的原作者 EA.3.8 ZIP 校验并提取本地加载器，不随本包分发加载器、游戏或资源。
+
+Beta 8 私人兼容候选：针对 0.1.256 的已报告主程序指纹检查，复用本地已校验 EA.3.8 加载器；读取实际内部构建标记与接口预检。未宣称游戏内功能已验证。
+
+Beta 8 Fix 私人测试修正：附带维护者此前提供的 EA.3.8 原始 ZIP 中的同一加载器字节（SHA-256 校验），不含其他游戏资源或模组，不公开分发，继续保留原作者许可和署名。
+
+Beta 8 公开候选准备：移除附带的原生库，改为从原作者正式 GitHub 发布页获取精确 ZIP，或使用已有原始 ZIP；进行双重 SHA-256 核验，仅本地提取所需加载器。此前私人 Fix 中的原生组件不随本包分发。

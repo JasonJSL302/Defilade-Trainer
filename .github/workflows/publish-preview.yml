@@ -1,0 +1,58 @@
+name: Publish Beta 8 community preview
+on:
+  push:
+    branches: [community-preview-beta8]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.repository == 'JasonJSL302/Defilade-Trainer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate and package source-only installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd payload && sha256sum -c payload.sha256)
+          (cd launcher && sha256sum -c launcher.sha256)
+          find . -name '*.command' -exec bash -n {} \;
+          bash -n payload/prepare-loader.sh launcher/launch.sh
+          python3 - <<'PY_CHECK'
+          from pathlib import Path
+          import subprocess
+          allowed = {".md", ".txt", ".gd", ".sha256", ".sh", ".command", ".applescript", ".yml"}
+          for name in subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0"):
+              if not name:
+                  continue
+              p = Path(name)
+              assert p.is_file() and not p.is_symlink() and p.suffix.lower() in allowed, name
+              assert p.stat().st_size <= 512*1024, name
+              p.read_text(encoding="utf-8")
+          PY_CHECK
+          name=Defilade-Trainer-v0.1.0-beta.8-macOS-arm64
+          git archive --format=zip --prefix="$name/" HEAD README.md RELEASE-NOTES.md LICENSE.txt 署名.txt 原生组件许可.txt 0-检查依赖.command 1-安装.command 2-启动.command 3-导出诊断.command 4-定位安装目录.command launcher payload > "$RUNNER_TEMP/$name.zip"
+          cd "$RUNNER_TEMP"
+          unzip -t "$name.zip"
+          sha256sum "$name.zip" > Defilade-Trainer-v0.1.0-beta.8-SHA256SUMS.txt
+      - name: Publish fixed-version prerelease once
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.1.0-beta.8 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to overwrite.'
+            exit 0
+          fi
+          gh release create v0.1.0-beta.8 \
+            "$RUNNER_TEMP/Defilade-Trainer-v0.1.0-beta.8-macOS-arm64.zip" \
+            "$RUNNER_TEMP/Defilade-Trainer-v0.1.0-beta.8-SHA256SUMS.txt" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Defilade Trainer v0.1.0-beta.8 — Apple Silicon experimental preview" \
+            --notes-file RELEASE-NOTES.md --prerelease
