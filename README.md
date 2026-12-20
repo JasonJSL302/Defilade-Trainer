@@ -2,12 +2,15 @@
 
 **Independent, community-maintained single-player helper for Defilade on macOS.**
 
-> **Status: Experimental — first public prerelease candidate prepared.** Private Beta 8 Fix received positive maintainer feedback on Steam 0.1.256 (Apple Silicon Mac). The separate noncommercial `v0.1.0-beta.8` installer candidate has been assembled, without game files or bundled native libraries. It is not yet public; game integration permission and final acceptance are outstanding.
+> **Status: Public experimental preview — v0.1.0-beta.8.** Private Beta 8 Fix received positive maintainer feedback on Steam 0.1.256 (Apple Silicon Mac). The separate free noncommercial preview is available below. It is unofficial, contains no game files or native loader, and has not completed full public-installer regression or game integration permission review. Use only where permitted.
 
 Defilade Trainer aims to make optional single-player quality-of-life tools easier to install and maintain on macOS, initially focusing on Apple Silicon.
 
 ## Downloads / 下载
-- [Releases](https://github.com/JasonJSL302/Defilade-Trainer/releases) — planned location for the first installable prerelease. **No installer has been published yet.**
+**[Download Beta 8 for macOS Apple Silicon (ZIP)](https://github.com/JasonJSL302/Defilade-Trainer/releases/download/v0.1.0-beta.8/Defilade-Trainer-v0.1.0-beta.8-macOS-arm64.zip)** — Steam build 0.1.256 only, offline single-player; free noncommercial community preview.
+
+- [Release notes](https://github.com/JasonJSL302/Defilade-Trainer/releases/tag/v0.1.0-beta.8) · [SHA-256 checksums](https://github.com/JasonJSL302/Defilade-Trainer/releases/download/v0.1.0-beta.8/Defilade-Trainer-v0.1.0-beta.8-SHA256SUMS.txt)
+- New users: extract the ZIP, run `1-安装.command`, and approve the original author's verified dependency download if prompted. Already using private Beta 8 Fix? No reinstall needed.
 - [Download current MIT development source (ZIP)](https://github.com/JasonJSL302/Defilade-Trainer/archive/refs/heads/main.zip) — read-only diagnostics and synthetic prototype only; this is not the game installer.
 - [Beta 8 progress and limitations](docs/COMPATIBILITY.md) · [Release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md)
 
@@ -29,9 +32,9 @@ Defilade Trainer aims to make optional single-player quality-of-life tools easie
 | Read-only compatibility doctor | Implemented |
 | Independent supply/refill/cap policy prototype | Synthetic tests only |
 | Automatic repository checks | Configured |
-| Game integration / installer / launcher | Private Beta 8 Fix usable per maintainer; separate binary-free release candidate prepared |
+| Game integration / installer / launcher | Private Beta 8 Fix usable per maintainer; separate source-only experimental installer published |
 | Real in-game verification | General positive maintainer report; individual feature acceptance still outstanding |
-| Public installable release | Not available |
+| Public installable release | v0.1.0-beta.8 experimental prerelease (not stable support) |
 
 ## Try the public development tools
 
@@ -53,10 +56,10 @@ The doctor reads the installed app's metadata and checks its files. It does not 
 4. Keep sanitized logs for bug reports.
 5. Do not upload game archives, proprietary files, or private save data.
 
-## Requirements (planned)
+## Requirements (experimental preview)
 - macOS; Apple Silicon first. Intel support is not promised.
 - Legitimate Steam installation of Defilade.
-- A game build listed as supported in release notes.
+- Only the exact game version and executable fingerprint listed in the release notes.
 - Dependencies only where their licenses and redistribution permissions allow.
 
 ## Development
@@ -76,7 +79,7 @@ AI tools have been used to assist the project maintainer with planning, drafting
 When reporting a bug, include macOS version, Mac architecture, game build, Trainer version, reproduction steps, and sanitized logs. Remove usernames, local paths, tokens, and personal data. Never upload game archives, proprietary files, or private save data.
 
 ## 中文简介
-Defilade Trainer 是独立、非官方的 macOS 单人修改器开发项目，原创代码使用 MIT 许可。目前公开的是只读版本检测工具和模拟测试原型，**不是可安装的游戏修改器**。已准备 v0.1.0-beta.8 免费非商业安装候选；私人版在 0.1.256 Apple 芯片 Mac 上已有总体正常反馈。仍需完成所选加载机制许可核实和公开包验收，之后才会在 Releases 放出安装包。欢迎提交 Issue 或贡献原创代码。
+Defilade Trainer 是独立、非官方的 macOS 单人修改器开发项目，原创代码使用 MIT 许可。主分支原创开发工具保持 MIT；独立免费非商业 v0.1.0-beta.8 预发布安装包已经上线。私人版在 0.1.256 Apple 芯片 Mac 上已有总体正常反馈，公开预览包仅用于离线单人，完整实机验收与游戏加载机制许可仍待核实。仅在适用规则允许时使用。欢迎提交 Issue 或贡献原创代码。
 
 ## Contributing
 Contributions are welcome within the project's scope. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Pull requests use the repository's template to describe changes and testing.
